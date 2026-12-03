@@ -1,0 +1,16 @@
+name: mahdialshirazi
+description: Official Mobile App for Sayyid Mahdi Al-Shirazi
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # إضافة مكتبة تشغيل الصوت التي تحدثنا عنها
+  audioplayers: ^5.2.1 
+
+flutter:
+  uses-material-design: true
